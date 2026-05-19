@@ -1,0 +1,104 @@
+.body {
+    
+    
+    
+    margin:200px;
+     margin-top: 80px;
+    background-color:white;
+    
+}
+
+
+
+.art1 p{
+    
+  padding:30px;
+  display:inline-table;
+    
+ 
+}
+.art2 p{
+    
+
+    display:inline-table;
+   }
+.art3 p{
+
+    padding:20px;
+    display:inline-table;
+}
+.art4 input{
+    margin-right: 150px;
+    float:right;
+
+}
+.art5 p{
+    padding: 40px;
+    display:inline-table;
+    
+}
+
+.art6 p{
+    padding: 55px;
+    display:inline;
+     
+    
+}
+.art7 p{
+    padding:20px;
+  display:inline-table;
+
+text-align: centre;
+
+}
+.art8 p{
+    padding: 20px;
+    display:inline-table;
+     
+
+
+}
+.art9 p{
+    padding: 30px;
+    display:inline-table;
+     
+
+
+}
+.art10 {
+    margin-right: 150px;
+   float:right;
+}
+.art11 {
+
+}
+.art12 input{
+    
+    margin-right: 150px;
+   float:right;
+   
+
+    }
+.pie h2{
+
+background:#A6331E;
+text-align: center;
+font-style: italic;
+color:#D4AF37;
+}
+
+.grupo1{
+    width: 1200px;
+    align-content: centre;
+    background-color:#FFEC99 ;
+}
+.boton12{
+ 
+
+}
+.boton13{
+     margin-top: 20px;
+     float:right;
+     margin-right:200px;
+    
+}
